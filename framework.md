@@ -1,6 +1,6 @@
 # 天命系统 · 方法论框架
 
-> **著作人：hollandly**
+> **著作人：<img src="hollandly-logo.svg" alt="hollandly 署名标志" width="20" style="vertical-align:-3px;margin-right:3px">hollandly**
 
 > 本系统将 **四柱八字、紫微斗数、周易、铁板神数** 四套传统命理体系，
 > 统一映射到同一组人生维度，进行**多源交叉验证**，再输出分级结论。
